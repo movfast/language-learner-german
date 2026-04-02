@@ -1,8 +1,8 @@
-import { stories } from "@/data/stories";
+import { allStories } from "@/data/all-stories";
 import { StoryReader } from "@/components/reading/StoryReader";
 
 export function generateStaticParams() {
-  return stories.map((s) => ({ slug: s.slug }));
+  return allStories.map((s) => ({ slug: s.slug }));
 }
 
 export default async function StoryPage({
@@ -11,7 +11,7 @@ export default async function StoryPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const story = stories.find((s) => s.slug === slug);
+  const story = allStories.find((s) => s.slug === slug);
 
   if (!story) {
     return (

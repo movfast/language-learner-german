@@ -1,4 +1,4 @@
-import { stories } from "@/data/stories";
+import { allStories } from "@/data/all-stories";
 import { StoryCard } from "@/components/reading/StoryCard";
 
 export default function ReadingPage() {
@@ -11,7 +11,7 @@ export default function ReadingPage() {
       </p>
 
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {stories.map((story) => (
+        {allStories.map((story) => (
           <StoryCard key={story.slug} story={story} />
         ))}
       </div>
