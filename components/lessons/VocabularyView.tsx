@@ -2,11 +2,23 @@
 
 import Link from "next/link";
 import { FlashcardDeck } from "@/components/lessons/FlashcardDeck";
-import { a1Vocabulary } from "@/data/vocabulary";
+import {
+  a1Vocabulary,
+  a2Vocabulary,
+  b1Vocabulary,
+  b2Vocabulary,
+  c1Vocabulary,
+  c2Vocabulary,
+} from "@/data/vocabulary";
 import type { VocabularyCard } from "@/lib/types";
 
 const vocabByLevel: Record<string, VocabularyCard[]> = {
   a1: a1Vocabulary,
+  a2: a2Vocabulary,
+  b1: b1Vocabulary,
+  b2: b2Vocabulary,
+  c1: c1Vocabulary,
+  c2: c2Vocabulary,
 };
 
 export function VocabularyView({ level }: { level: string }) {

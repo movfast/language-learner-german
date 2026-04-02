@@ -16,8 +16,14 @@ const quickActions = [
   {
     href: "/reading",
     title: "Reading",
-    description: "German novellas for adults with hover translations",
+    description: "German novellas for adults with hover translations and read-aloud",
     icon: "📖",
+  },
+  {
+    href: "/chat",
+    title: "Chat",
+    description: "Practice German conversation with Deutsch-Bot",
+    icon: "💬",
   },
 ];
 
@@ -62,7 +68,7 @@ export default function Home() {
         <h2 className="mb-10 text-center text-3xl font-bold tracking-tight text-fg">
           Start Your Journey
         </h2>
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {quickActions.map((action) => (
             <Link
               key={action.href}

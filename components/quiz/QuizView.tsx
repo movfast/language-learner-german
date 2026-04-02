@@ -2,11 +2,23 @@
 
 import Link from "next/link";
 import { QuizEngine } from "@/components/quiz/QuizEngine";
-import { a1Quizzes } from "@/data/quizzes";
+import {
+  a1Quizzes,
+  a2Quizzes,
+  b1Quizzes,
+  b2Quizzes,
+  c1Quizzes,
+  c2Quizzes,
+} from "@/data/quizzes";
 import type { QuizQuestion } from "@/lib/types";
 
 const quizzesByLevel: Record<string, QuizQuestion[]> = {
   a1: a1Quizzes,
+  a2: a2Quizzes,
+  b1: b1Quizzes,
+  b2: b2Quizzes,
+  c1: c1Quizzes,
+  c2: c2Quizzes,
 };
 
 export function QuizView({ level }: { level: string }) {

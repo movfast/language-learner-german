@@ -2,11 +2,23 @@
 
 import Link from "next/link";
 import { FlashcardDeck } from "@/components/lessons/FlashcardDeck";
-import { a1Grammar } from "@/data/grammar";
+import {
+  a1Grammar,
+  a2Grammar,
+  b1Grammar,
+  b2Grammar,
+  c1Grammar,
+  c2Grammar,
+} from "@/data/grammar";
 import type { GrammarCard } from "@/lib/types";
 
 const grammarByLevel: Record<string, GrammarCard[]> = {
   a1: a1Grammar,
+  a2: a2Grammar,
+  b1: b1Grammar,
+  b2: b2Grammar,
+  c1: c1Grammar,
+  c2: c2Grammar,
 };
 
 export function GrammarView({ level }: { level: string }) {

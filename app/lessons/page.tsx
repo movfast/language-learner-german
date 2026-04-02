@@ -3,11 +3,11 @@ import type { CEFRLevel } from "@/lib/types";
 
 const allLevels: { level: CEFRLevel; name: string; active: boolean }[] = [
   { level: "A1", name: "Beginner", active: true },
-  { level: "A2", name: "Elementary", active: false },
-  { level: "B1", name: "Intermediate", active: false },
-  { level: "B2", name: "Upper Intermediate", active: false },
-  { level: "C1", name: "Advanced", active: false },
-  { level: "C2", name: "Mastery", active: false },
+  { level: "A2", name: "Elementary", active: true },
+  { level: "B1", name: "Intermediate", active: true },
+  { level: "B2", name: "Upper Intermediate", active: true },
+  { level: "C1", name: "Advanced", active: true },
+  { level: "C2", name: "Mastery", active: true },
 ];
 
 const levelBg: Record<string, string> = {

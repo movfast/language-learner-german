@@ -10,6 +10,7 @@ const navItems = [
   { href: "/lessons", label: "LESSONS" },
   { href: "/levels", label: "LEVELS" },
   { href: "/reading", label: "READING" },
+  { href: "/chat", label: "CHAT" },
 ];
 
 export function Navbar() {
